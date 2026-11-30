@@ -26,6 +26,7 @@ Généré depuis `roles/cloud_backend/templates/cloud-backend.env.j2` :
 - OAuth Google / Apple (`GOOGLE_*`, `APPLE_*`)
 - SMTP newsletter (`SMTP_*`)
 - Emails transactionnels admin (mêmes variables `SMTP_*` — bienvenue, allocation appareils, etc.)
+- `SUPPORT_EMAIL` : adresse de contact affichée dans ces emails (défaut `support@essensys.fr`, indépendante de `SMTP_FROM`)
 - New Relic APM (`NEW_RELIC_*`)
 
 ### Secrets Ansible (vault)
