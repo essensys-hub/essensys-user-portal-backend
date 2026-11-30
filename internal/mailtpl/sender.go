@@ -116,9 +116,16 @@ func PortalURL() string {
 	return "https://www.essensys.fr/"
 }
 
+// DefaultSupportEmail is the mailbox customers are told to write to.
+const DefaultSupportEmail = "support@essensys.fr"
+
+// SupportEmail is the contact address printed in transactional emails.
+//
+// It no longer falls back to SMTP_FROM: the sending address is usually a
+// no-reply mailbox, and printing it as "Contact" sent customers nowhere.
 func SupportEmail() string {
-	if v := strings.TrimSpace(os.Getenv("SMTP_FROM")); v != "" {
+	if v := strings.TrimSpace(os.Getenv("SUPPORT_EMAIL")); v != "" {
 		return v
 	}
-	return "support@essensys.fr"
+	return DefaultSupportEmail
 }

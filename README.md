@@ -25,6 +25,7 @@ OpenSpec : `essensys-raspberry-gateway/openspec/changes/essensys-cloud-backend-c
 | `JWT_SECRET` | — | Partagé avec support-site |
 | `ADMIN_TOKEN` | `essensys-admin-secret` | Token legacy admin (scripts) |
 | `SMTP_*` | — | Envoi newsletter (Phase 3) |
+| `SUPPORT_EMAIL` | `support@essensys.fr` | Adresse de contact affichée dans les emails (`{{support_email}}`) |
 | `PORT` | `8080` prod / `8081` dev | Port HTTP |
 
 ## Démarrage local

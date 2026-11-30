@@ -21,7 +21,7 @@ func SampleTemplateVars() TemplateVars {
 		"gateway_ip":          "82.67.136.197",
 		"armoire_label":       "ARM-001",
 		"armoire_ip":          "10.0.1.42",
-		"support_email":       "noreply@essensys.fr",
+		"support_email":       "support@essensys.fr",
 	}
 }
 
